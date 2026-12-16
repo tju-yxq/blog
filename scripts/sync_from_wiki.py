@@ -24,6 +24,7 @@ DEFAULT_TAGS = {
     "block-size-modifiable": ["Block Size", "vLLM", "Prefix Cache"],
     "block-size-hybrid": ["Block Size", "Hybrid Attention", "vLLM"],
     "long-context-attention": ["Attention", "KV Cache", "DSA"],
+    "mflashkv-vs-tidecache": ["KV Cache", "MFlashKV", "TideCache", "Offloading", "CUDA Graph"],
 }
 
 
@@ -129,6 +130,9 @@ def sync(wiki_root: Path, blog_root: Path) -> None:
             body = re.sub(r"\]\(block-size/", "](/img/block-size/", body)
             body = re.sub(r"\]\(/notes/[a-z0-9-]+/([a-z0-9-]+)(?:\.html)?\)", r"](/posts/\1/)", body)
             body = re.sub(r"\]\(/notes/ai-infra/\)", "](/categories/AI-Infra/)", body)
+            # Rewrite static lecture HTML embeds/links from /wiki/lectures/ to /blog/lectures/
+            body = body.replace('src="/wiki/lectures/', 'src="/blog/lectures/')
+            body = body.replace('href="/wiki/lectures/', 'href="/blog/lectures/')
 
             # Convert VitePress ::: container blocks to standard blockquotes
             body = re.sub(

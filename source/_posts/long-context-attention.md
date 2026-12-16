@@ -15,7 +15,7 @@ tags:
 
 这是一份**独立可交互的中文图解讲义**，包含六张直接从技术报告裁下来的架构原图、一个可切换机制的注意力实验、一个百万上下文预算计算器，以及一节自测题，完整阅读约 18 分钟。
 
-<a class="lc-entry" href="/wiki/lectures/long-context-attention/">
+<a class="lc-entry" href="/blog/lectures/long-context-attention/">
   <span class="lc-entry__title">打开交互讲义 →</span>
   <span class="lc-entry__meta">18 分钟 / 6 张报告原图 / 单文件离线可用 / 支持打印为 PDF</span>
 </a>
@@ -57,7 +57,7 @@ tags:
 ## 一并部署的材料
 
 - 5 份原始技术报告 PDF（讲义里的「本地 PDF」链接指向它们，与讲义同目录）
-- 配套中文讲解稿：<a href="/wiki/lectures/long-context-attention/attention-explainer-script.md">attention-explainer-script.md</a>
+- 配套中文讲解稿：<a href="/blog/lectures/long-context-attention/attention-explainer-script.md">attention-explainer-script.md</a>
 
 > **说明**
 > 上面这个讲解稿是 `docs/public/` 下的静态文件，不是站内页面，所以用原始 HTML 链接引用。
