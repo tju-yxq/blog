@@ -1,7 +1,7 @@
 ---
 title: "MFlashKV vs. TideCache Streamer：跨层传输与分层加载机制深度对比"
 date: 2026-11-25 12:00:00
-updated: 2026-11-25 12:00:00
+updated: 2026-12-16 20:38:06
 description: "从架构、VMM 别名双槽、GPU 直发 NVMe-over-RDMA、逐层重叠窗口、CUDA Graph 兼容到带宽/延迟上界，系统拆解 MFlashKV（L3 稀疏按需）与 TideCache Cache Streamer（L2 密集流式）两条跨层 KV 传输路线，含 6 个内嵌交互图解。"
 categories:
   - AI Infra
