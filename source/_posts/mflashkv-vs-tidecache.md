@@ -1,7 +1,7 @@
 ---
 title: "MFlashKV vs. TideCache Streamer：跨层传输与分层加载机制深度对比"
 date: 2026-11-25 12:00:00
-updated: 2026-12-17 10:40:09
+updated: 2026-12-17 11:40:06
 description: "从模型与硬件底座（Base）差异出发，厘清 MoE / 块稀疏 / 混合模型、L2 与 L3 搬运动机、SSD 带宽对账、CPU 与 GPU 发起的底层控制流以及 CUDA Graph 兼容机制，系统拆解 TideCache Streamer 与 MFlashKV 两条跨层 KV 传输路线，含 7 个内嵌交互图解。"
 categories:
   - AI Infra
